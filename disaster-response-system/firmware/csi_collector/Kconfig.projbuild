@@ -1,0 +1,35 @@
+menu "CSI Collector Configuration"
+
+    config NODE_ID
+        int "Node ID (0-5)"
+        default 0
+        range 0 5
+        help
+            Unique ID for this ESP32 node. Set different values for each node.
+
+    config SERVER_IP
+        string "Backend server IP address"
+        default "192.168.1.100"
+        help
+            IP address of the PC running the disaster response backend server.
+
+    config SERVER_PORT
+        int "Backend server TCP port"
+        default 9000
+        range 1024 65535
+        help
+            TCP port for CSI data transmission.
+
+    config WIFI_SSID
+        string "WiFi SSID"
+        default "your_wifi_ssid"
+        help
+            WiFi network name. All ESP32 nodes and the backend PC should be on the same network.
+
+    config WIFI_PASSWORD
+        string "WiFi Password"
+        default "your_wifi_password"
+        help
+            WiFi password.
+
+endmenu

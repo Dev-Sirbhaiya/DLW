@@ -1,0 +1,24 @@
+# Install core requirements first: pip install -r requirements.txt
+# Then install ML requirements: pip install -r requirements-ml.txt
+# For GPU (CUDA 12.1): use the --index-url flag below
+# For CPU only: remove --index-url line and use: pip install torch torchvision
+
+#--index-url https://download.pytorch.org/whl/cu121
+torch>=2.3.0
+torchvision>=0.18.0
+
+# Remove --index-url line above if CPU-only, then install these separately:
+transformers>=4.41.0
+huggingface-hub>=0.23.0
+ultralytics>=8.2.0
+segment-anything @ git+https://github.com/facebookresearch/segment-anything.git
+pycocotools>=2.0.7
+
+# 3D Gaussian Splatting (gsplat) — optional, needs GPU + CUDA
+# gsplat>=1.0.0  # Install separately: pip install gsplat
+
+# Nerfstudio — optional, needs GPU + CUDA + COLMAP
+# pip install nerfstudio  # Follow: https://docs.nerf.studio/quickstart/installation.html
+
+# CSIKit for ESP32 CSI parsing
+# csikit>=0.3.0  # Install separately: pip install csikit

@@ -1,0 +1,51 @@
+# ── Python ─────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# ── Node / Frontend ───────────────────────────────────────
+node_modules/
+frontend/dist/
+
+# ── ML model weights (too large for git — download separately) ─
+*.pth
+*.safetensors
+*.onnx
+disaster-response-system/data/models/yolov8n.pt
+disaster-response-system/yolov8n.pt
+
+# ── Session data (generated at runtime) ───────────────────
+disaster-response-system/data/sessions/
+disaster-response-system/data/colmap/
+
+# ── COLMAP binary distribution (250 MB) ──────────────────
+colmap-x64-windows-nocuda/
+
+# ── Zip archives ──────────────────────────────────────────
+*.zip
+
+# ── Environment / secrets ─────────────────────────────────
+.env
+.env.local
+
+# ── IDE / OS ──────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+Thumbs.db
+.DS_Store
+
+# ── Claude artifacts ──────────────────────────────────────
+.claude/
+
+# ── Duplicate / reference copies ──────────────────────────
+for claude/
